@@ -1,0 +1,60 @@
+{
+"mambular": {
+    "model": {
+        "d_model": 64,
+        "n_layers": 4,
+        "d_conv": 4,
+        "dilation": 1,
+        "expand_factor": 2,
+        "bias": false,
+        "dropout": 0.0,
+        "dt_rank": "auto",
+        "d_state": 128,
+        "dt_scale": 1.0,
+        "dt_init": "random",
+        "dt_max": 0.1,
+        "dt_min": 0.0001,
+        "dt_init_floor": 0.0001,
+        "norm": "RMSNorm",
+        "activation": "SiLU", 
+        "conv_bias": false,
+        "AD_weight_decay": true,
+        "BC_layer_norm": false,
+        "pooling_method": "avg",
+        "bidirectional": false,
+        "use_learnable_interaction": false,
+        "use_cls": false,
+        "use_pscan": false,
+        "mamba_version": "mamba-torch",
+        "head_layer_sizes": [],
+        "head_dropout": 0.5,
+        "head_skip_layers": false,
+        "head_activation": "SELU",
+        "head_use_batch_norm": false,
+        "batch_norm": false,
+        "layer_norm": false,
+        "layer_norm_eps": 1e-05,
+        "cat_encoding": "int"
+    },
+    "embedding": {
+        "use_embeddings": false,
+        "embedding_activation": "Identity",
+        "embedding_type": "linear",
+        "embedding_bias": false,
+        "embedding_dropout": 0.0,
+        "layer_norm_after_embedding": false,
+        "plr_lite": false,
+        "n_frequencies": 48,
+        "frequencies_init_scale": 0.01,
+        "embedding_projection": true,
+        "shuffle_embeddings": false
+    },
+    "training": {
+        "lr": 0.0001,
+        "lr_patience": 10,
+        "weight_decay": 0.000001,
+        "lr_factor": 0.1
+    }
+    }
+}
+

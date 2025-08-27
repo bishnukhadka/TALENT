@@ -882,5 +882,8 @@ def get_method(model):
     elif model == 'mitra':
         from TALENT.model.methods.mitra import MitraMethod
         return MitraMethod
+    elif model == 'mambular':
+        from TALENT.model.methods.mambular import MambularMethod
+        return MambularMethod
     else:
         raise NotImplementedError("Model \"" + model + "\" not yet implemented")
